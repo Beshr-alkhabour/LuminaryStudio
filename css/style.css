@@ -432,7 +432,7 @@ h4 {
   position: relative;
   z-index: 1;
   margin-inline: auto;
-  max-width: 880px;
+  max-width: 980px;
 }
 
 .hero-badge {
@@ -458,9 +458,15 @@ h4 {
 }
 
 .hero h1 {
-  font-size: clamp(2.7rem, 7.5vw, 5.4rem);
+  font-size: clamp(2.3rem, 5.6vw, 4rem);
   letter-spacing: -0.03em;
   margin-bottom: 1.6rem;
+}
+
+/* Hero-H1: Umbruch nach „Wien:" nur auf breiten Screens */
+.hero h1 .br-wide { display: none; }
+@media (min-width: 860px) {
+  .hero h1 .br-wide { display: inline; }
 }
 
 .glow-word {
