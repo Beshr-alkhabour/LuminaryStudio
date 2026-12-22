@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" data-light="day">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work: websites from Vienna | Luminary Studio</title>
+  <meta name="description" content="Client websites, our own product Fluxa and concepts by Luminary Studio, a web design studio in Vienna.">
+  <link rel="canonical" href="https://www.luminary-studio.at/en/projekte.html">
+  <link rel="alternate" hreflang="de" href="https://www.luminary-studio.at/projekte.html">
+  <link rel="alternate" hreflang="en" href="https://www.luminary-studio.at/en/projekte.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.luminary-studio.at/projekte.html">
+  <meta name="theme-color" content="#e3eaf0">
+  <link rel="icon" type="image/svg+xml" href="/assets/logo/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Luminary Studio">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Work: websites from Vienna | Luminary Studio">
+  <meta property="og:description" content="Client websites, our own product Fluxa and concepts by Luminary Studio, a web design studio in Vienna.">
+  <meta property="og:url" content="https://www.luminary-studio.at/en/projekte.html">
+  <meta property="og:image" content="https://www.luminary-studio.at/assets/logo/og-tageslicht.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/assets/fonts/Commissioner-Flare.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/Commissioner-Text.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+  /* Sonnenhöhe über Wien, damit die Seite sofort im richtigen Licht erscheint */
+  (function(w,d){
+    var R=Math.PI/180;
+    w.sunAt=function(ms){
+      var n=ms/864e5-10957.5,L=280.46+.9856474*n,g=(357.528+.9856003*n)*R,
+      l=(L+1.915*Math.sin(g)+.02*Math.sin(2*g))*R,e=23.439*R,
+      dec=Math.asin(Math.sin(e)*Math.sin(l)),ra=Math.atan2(Math.cos(e)*Math.sin(l),Math.cos(l)),
+      h=(280.46062+360.98564737*n+16.3725)*R-ra,p=48.2085*R;
+      return{alt:Math.asin(Math.sin(p)*Math.sin(dec)+Math.cos(p)*Math.cos(dec)*Math.cos(h))/R,
+      ha:Math.atan2(Math.sin(h),Math.cos(h))/R};
+    };
+    w.setLight=function(m){
+      d.documentElement.setAttribute("data-light",m);
+      var t=d.querySelector('meta[name="theme-color"]');if(t)t.content=m==="day"?"#e3eaf0":"#0a1628";
+    };
+    var t=Date.now();try{var s=sessionStorage.getItem("licht");if(s)t=+s}catch(e){}
+    w.lightTime=t;w.setLight(sunAt(t).alt>-1?"day":"night");d.documentElement.classList.add("js");
+  })(window,document);
+  </script>
+  <link rel="stylesheet" href="/css/style.css?v=eb9ab912">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.luminary-studio.at/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Work",
+      "item": "https://www.luminary-studio.at/en/projekte.html"
+    }
+  ]
+}
+</script>
+</head>
+<body class="page">
+<a class="skip" href="#inhalt">Skip to content</a>
+<header class="head" id="kopf">
+  <div class="wrap head-in">
+    <a href="/en/" class="logo" aria-label="Luminary Studio, home"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 14.6 9.4 23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6Z"></path></svg>
+<span>Luminary Studio</span></a>
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a href="/en/#projekte">Work</a>
+      <a href="/en/#leistungen">Services</a>
+      <a href="/en/#prozess">Process</a>
+      <a href="/en/#preise">Pricing</a>
+      <a href="/en/#ueber-uns">About</a>
+      <a href="/en/#faq">Questions</a>
+    </nav>
+    <div class="head-act">
+      <a class="lang" href="/projekte.html" hreflang="de" lang="de" aria-label="Zur deutschen Version">DE</a>
+      <a class="btn btn-s" href="/en/#kontakt">Start a project</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+<main id="inhalt" tabindex="-1">
+<div class="wrap">
+<div class="top"><nav class="crumb" aria-label="Breadcrumb"><a href="/en/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Work</span></nav>
+<h1>Websites, a product of our own and concepts</h1>
+<p class="lead">Each project states whether it was commissioned, is our own or was built to try something out.</p></div>
+<h2 class="sr">Projects</h2>
+<div class="work">
+  <a class="tile tile-wide t-msh" href="/en/projekte/msh-photovoltaik.html">
+    <div class="tile-txt">
+      <h3>MSH Photovoltaik</h3>
+      <p class="tag">Client, Bremen</p>
+      <p>A family business that installs solar systems. The site shows on the first screen what MSH does and leads to one action: the installation request.</p>
+      <span class="more"><span>Read the case study</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</span>
+    </div>
+    <div class="screens">
+      <div class="scr scr-d"><picture><source srcset="/assets/work/msh-lang.avif" type="image/avif"><img src="/assets/work/msh-lang.webp" width="1200" height="2300" loading="lazy" decoding="async" alt="MSH Photovoltaik website with the headline “Photovoltaik-Montage aus Bremen”"></picture></div>
+      <div class="scr scr-m"><picture><source srcset="/assets/work/msh-handy.avif" type="image/avif"><img src="/assets/work/msh-handy.webp" width="520" height="1125" loading="lazy" decoding="async" alt="The same website on a phone"></picture></div>
+    </div>
+  </a>
+  <a class="tile t-korn" href="https://kornfeld-b-ckerei.vercel.app/" target="_blank" rel="noopener">
+    <div class="tile-txt">
+      <h3>Bäckerei Kornfeld</h3>
+      <p class="tag">Concept, fictional business</p>
+      <p>Three branches, a full menu and a digital stamp card. Built to show what a food business site can do.</p>
+      <span class="more"><span>Open the live demo</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</span>
+    </div>
+    <div class="screens"><div class="scr scr-d"><picture><source srcset="/assets/work/kornfeld-lang.avif" type="image/avif"><img src="/assets/work/kornfeld-lang.webp" width="1200" height="2300" loading="lazy" decoding="async" alt="Concept website for the Kornfeld bakery"></picture></div></div>
+  </a>
+  <a class="tile t-klein" href="/en/projekte/kleintierkardiologie.html">
+    <div class="tile-txt">
+      <h3>Kleintierkardiologie</h3>
+      <p class="tag">Redesign concept, not commissioned</p>
+      <p>How a specialist veterinary practice in Vienna could speak to worried pet owners and referring vets on one site.</p>
+      <span class="more"><span>Read about the concept</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</span>
+    </div>
+    <div class="screens"><div class="scr scr-d"><picture><source srcset="/assets/work/kleintier-lang.avif" type="image/avif"><img src="/assets/work/kleintier-lang.webp" width="1200" height="1900" loading="lazy" decoding="async" alt="Redesign concept for a veterinary cardiology practice"></picture></div></div>
+  </a>
+  <a class="tile tile-wide tile-flip t-fluxa" href="/en/projekte/fluxa.html">
+    <div class="tile-txt">
+      <h3>Fluxa</h3>
+      <p class="tag">Our own product, web app</p>
+      <p>A budgeting app that divides your income before the month begins. Works offline, needs no account, keeps all data on the device.</p>
+      <span class="more"><span>Read the case study</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</span>
+    </div>
+    <div class="screens">
+      <div class="scr scr-d scr-fix"><picture><source srcset="/assets/work/fluxa.avif" type="image/avif"><img src="/assets/work/fluxa.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Fluxa product page"></picture></div>
+      <div class="scr scr-m"><picture><source srcset="/assets/work/fluxa-handy.avif" type="image/avif"><img src="/assets/work/fluxa-handy.webp" width="451" height="976" loading="lazy" decoding="async" alt="Monthly plan in the Fluxa app: €2,300 split across fixed costs, everyday spending and savings"></picture></div>
+    </div>
+  </a>
+</div>
+<section class="older"><h2>Earlier client websites</h2>
+<a href="https://grand.onepage.me/" target="_blank" rel="noopener"><picture><source srcset="/assets/work/grand.avif" type="image/avif"><img src="/assets/work/grand.webp" width="1200" height="750" loading="lazy" alt="Fahrschule Grand website"></picture><h3>Fahrschule Grand</h3><p>Driving school in Vienna. Sign-up and study material on one page.</p></a>
+<a href="https://blumen-larose.onepage.me/" target="_blank" rel="noopener"><picture><source srcset="/assets/work/blumen.avif" type="image/avif"><img src="/assets/work/blumen.webp" width="1200" height="750" loading="lazy" alt="Blumen La Rose website"></picture><h3>Blumen La Rose</h3><p>Flower shop with a gallery and ordering through Instagram.</p></a>
+</section>
+<div class="case-cta" style="padding-bottom:var(--sec)"><a class="btn btn-l" href="/en/#kontakt">Start a project</a></div>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <a href="/en/" class="logo" aria-label="Luminary Studio, home"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 14.6 9.4 23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6Z"></path></svg>
+<span>Luminary Studio</span></a>
+      <p>Where vision meets light.</p>
+    </div>
+    <address>
+      <a href="mailto:info@luminary-studio.at">info@luminary-studio.at</a>
+      <a href="tel:+4368120491565">+43 681 20491565</a>
+      <span>Handelskai 214, 1020 Wien</span>
+    </address>
+    <ul>
+      <li><a href="/en/projekte.html">All projects</a></li>
+      <li><a href="https://www.instagram.com/luminary.studio1/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="/impressum.html">Legal notice (German)</a></li>
+      <li><a href="/datenschutz.html">Privacy policy (German)</a></li>
+    </ul>
+    <p class="foot-c">© 2026 Luminary Studio</p>
+  </div>
+</footer>
+<script defer src="/js/main.js?v=95b4ff99"></script>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

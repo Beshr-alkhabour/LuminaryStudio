@@ -1,42 +1,71 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" data-light="day">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Datenschutzerklärung — Luminary Studio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Datenschutzerklärung | Luminary Studio</title>
+  <meta name="description" content="Datenschutzerklärung von Luminary Studio, Wien.">
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#060D18">
-  <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
-  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/style.css">
+  <meta name="theme-color" content="#e3eaf0">
+  <link rel="icon" type="image/svg+xml" href="/assets/logo/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Luminary Studio">
+  <meta property="og:locale" content="de_AT">
+  <meta property="og:title" content="Datenschutzerklärung | Luminary Studio">
+  <meta property="og:description" content="Datenschutzerklärung von Luminary Studio, Wien.">
+  <meta property="og:url" content="https://www.luminary-studio.at/datenschutz.html">
+  <meta property="og:image" content="https://www.luminary-studio.at/assets/logo/og-tageslicht.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/assets/fonts/Commissioner-Flare.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/Commissioner-Text.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+  /* Sonnenhöhe über Wien, damit die Seite sofort im richtigen Licht erscheint */
+  (function(w,d){
+    var R=Math.PI/180;
+    w.sunAt=function(ms){
+      var n=ms/864e5-10957.5,L=280.46+.9856474*n,g=(357.528+.9856003*n)*R,
+      l=(L+1.915*Math.sin(g)+.02*Math.sin(2*g))*R,e=23.439*R,
+      dec=Math.asin(Math.sin(e)*Math.sin(l)),ra=Math.atan2(Math.cos(e)*Math.sin(l),Math.cos(l)),
+      h=(280.46062+360.98564737*n+16.3725)*R-ra,p=48.2085*R;
+      return{alt:Math.asin(Math.sin(p)*Math.sin(dec)+Math.cos(p)*Math.cos(dec)*Math.cos(h))/R,
+      ha:Math.atan2(Math.sin(h),Math.cos(h))/R};
+    };
+    w.setLight=function(m){
+      d.documentElement.setAttribute("data-light",m);
+      var t=d.querySelector('meta[name="theme-color"]');if(t)t.content=m==="day"?"#e3eaf0":"#0a1628";
+    };
+    var t=Date.now();try{var s=sessionStorage.getItem("licht");if(s)t=+s}catch(e){}
+    w.lightTime=t;w.setLight(sunAt(t).alt>-1?"day":"night");d.documentElement.classList.add("js");
+  })(window,document);
+  </script>
+  <link rel="stylesheet" href="/css/style.css?v=eb9ab912">
 </head>
-<body>
-
-  <header class="site-header scrolled">
-    <div class="container header-inner">
-      <a href="index.html" class="logo" aria-label="Luminary Studio — Startseite">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="#D9A441" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <path d="M12 1 L14.6 9.4 L23 12 L14.6 14.6 L12 23 L9.4 14.6 L1 12 L9.4 9.4 Z"/>
-        </svg>
-        <span class="wordmark">
-          <span>Luminary</span>
-          <span class="line2">Studio</span>
-        </span>
-      </a>
-      <div class="header-actions">
-        <a href="index.html" class="btn btn-ghost header-cta">Zurück zur Startseite</a>
-      </div>
+<body class="page">
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="head" id="kopf">
+  <div class="wrap head-in">
+    <a href="/" class="logo" aria-label="Luminary Studio, Startseite"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 14.6 9.4 23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6Z"></path></svg>
+<span>Luminary Studio</span></a>
+    <nav class="nav" id="nav" aria-label="Hauptnavigation">
+      <a href="/#projekte">Projekte</a>
+      <a href="/#leistungen">Leistungen</a>
+      <a href="/#prozess">Ablauf</a>
+      <a href="/#preise">Preise</a>
+      <a href="/#ueber-uns">Über uns</a>
+      <a href="/#faq">Fragen</a>
+    </nav>
+    <div class="head-act">
+      <a class="lang" href="/en/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <a class="btn btn-s" href="/#kontakt">Projekt starten</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menü"><i></i><i></i></button>
     </div>
-  </header>
-
-  <main class="container legal-page">
-    <h1>Datenschutzerklärung</h1>
-
-    <p class="placeholder-note">
-      Hinweis: Diese Datenschutzerklärung wurde nach bestem Wissen erstellt.
-      Vor dem Launch empfehlen wir eine rechtliche Prüfung (DSGVO bzw. revDSG in der Schweiz).
-    </p>
-
+  </div>
+</header>
+<main id="inhalt" tabindex="-1">
+<div class="wrap"><div class="legal"><div class="top" style="padding-bottom:0"><h1>Datenschutzerklärung</h1></div>
     <h2>1. Verantwortliche Stelle</h2>
     <p>
       Luminary Studio<br>
@@ -44,7 +73,6 @@
       Handelskai 214, 1020 Wien, Österreich<br>
       E-Mail: info@luminary-studio.at
     </p>
-
     <h2>2. Erhebung und Verarbeitung personenbezogener Daten</h2>
     <p>
       Beim Besuch dieser Website werden durch den Hosting-Anbieter automatisch technische
@@ -52,7 +80,6 @@
       gespeichert. Diese Daten dienen ausschließlich der Sicherstellung eines störungsfreien
       Betriebs und werden nicht mit anderen Datenquellen zusammengeführt.
     </p>
-
     <h2>3. Kontaktformular (Formspree)</h2>
     <p>
       Wenn Sie uns über das Kontaktformular eine Anfrage senden, werden die von Ihnen angegebenen
@@ -89,18 +116,15 @@
       Weitere Informationen finden Sie in der Datenschutzerklärung von Cal.com:
       <a href="https://cal.com/privacy" target="_blank" rel="noopener">cal.com/privacy</a>.
     </p>
-
     <h2>4. Cookies und lokale Speicherung</h2>
     <p>
       Diese Website verwendet <strong>keine Cookies</strong> und keine Dienste, die Cookies
       setzen oder Sie über Websites hinweg verfolgen. Zur anonymen, cookiefreien
       Reichweitenmessung setzen wir lediglich Vercel Web Analytics ein (siehe Abschnitt&nbsp;5).
-      Ihre Sprachauswahl (Deutsch/Englisch) wird lokal in Ihrem Browser (localStorage)
-      gespeichert, damit sie beim nächsten Besuch erhalten bleibt. Dabei werden keine
-      personenbezogenen Daten verarbeitet und keine Daten an uns oder Dritte übertragen.
-      Sie können diese Speicherung jederzeit über die Einstellungen Ihres Browsers löschen.
+      Wenn Sie auf der Startseite die Sonne verschieben, merkt sich Ihr Browser die gewählte Uhrzeit
+      (sessionStorage), damit das Licht beim Wechsel zwischen den Seiten gleich bleibt. Der Wert enthält
+      keine personenbezogenen Daten, wird nicht übertragen und beim Schließen des Tabs gelöscht.
     </p>
-
     <h2>5. Reichweitenmessung (Vercel Web Analytics)</h2>
     <p>
       Zur statistischen Auswertung der Nutzung dieser Website (z.&nbsp;B. Anzahl der
@@ -120,22 +144,19 @@
       Weitere Informationen:
       <a href="https://vercel.com/docs/analytics/privacy-policy" target="_blank" rel="noopener">vercel.com/docs/analytics/privacy-policy</a>.
     </p>
-
     <h2>6. Webfonts (lokal eingebunden)</h2>
     <p>
-      Diese Website verwendet die Schriftarten „Inter" und „Space Grotesk". Die Schriftdateien
-      sind lokal auf unserem Server eingebunden — beim Aufruf der Seite wird
+      Diese Website verwendet die Schriftart „Commissioner“. Die Schriftdateien
+      sind lokal auf unserem Server eingebunden: beim Aufruf der Seite wird
       <strong>keine Verbindung zu Servern von Google</strong> oder anderen Drittanbietern
       hergestellt. Es werden dabei keine personenbezogenen Daten übertragen.
     </p>
-
     <h2>7. SSL-/TLS-Verschlüsselung</h2>
     <p>
       Diese Website nutzt aus Sicherheitsgründen und zum Schutz der Übertragung vertraulicher
       Inhalte eine SSL-/TLS-Verschlüsselung. Eine verschlüsselte Verbindung erkennen Sie an
       „https://" in der Adresszeile Ihres Browsers.
     </p>
-
     <h2>8. Ihre Rechte</h2>
     <p>
       Sie haben jederzeit das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der
@@ -155,21 +176,31 @@
       Datenschutzbehörde (Barichgasse 40–42, 1030 Wien,
       <a href="https://www.dsb.gv.at" target="_blank" rel="noopener">www.dsb.gv.at</a>).
     </p>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-bottom">
-        <span>© 2026 Luminary Studio. Alle Rechte vorbehalten.</span>
-        <span><a href="index.html">Startseite</a> · <a href="impressum.html">Impressum</a></span>
-      </div>
+  </div></div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <a href="/" class="logo" aria-label="Luminary Studio, Startseite"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 14.6 9.4 23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6Z"></path></svg>
+<span>Luminary Studio</span></a>
+      <p>Where vision meets light.</p>
     </div>
-  </footer>
-
-  <!-- Vercel Web Analytics (cookiefrei, siehe Datenschutz) -->
-  <script>
-    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-  </script>
-  <script defer src="/_vercel/insights/script.js"></script>
+    <address>
+      <a href="mailto:info@luminary-studio.at">info@luminary-studio.at</a>
+      <a href="tel:+4368120491565">+43 681 20491565</a>
+      <span>Handelskai 214, 1020 Wien</span>
+    </address>
+    <ul>
+      <li><a href="/projekte.html">Alle Projekte</a></li>
+      <li><a href="https://www.instagram.com/luminary.studio1/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="/impressum.html">Impressum</a></li>
+      <li><a href="/datenschutz.html">Datenschutz</a></li>
+    </ul>
+    <p class="foot-c">© 2026 Luminary Studio</p>
+  </div>
+</footer>
+<script defer src="/js/main.js?v=95b4ff99"></script>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

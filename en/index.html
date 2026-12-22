@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en" data-light="day">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web design in Vienna: websites for local businesses | Luminary Studio</title>
+  <meta name="description" content="Web design studio in Vienna: custom websites for local businesses, practices and start-ups. Hand-coded, built for phones and personally looked after.">
+  <link rel="canonical" href="https://www.luminary-studio.at/en/">
+  <link rel="alternate" hreflang="de" href="https://www.luminary-studio.at/">
+  <link rel="alternate" hreflang="en" href="https://www.luminary-studio.at/en/">
+  <link rel="alternate" hreflang="x-default" href="https://www.luminary-studio.at/">
+  <meta name="theme-color" content="#e3eaf0">
+  <link rel="icon" type="image/svg+xml" href="/assets/logo/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Luminary Studio">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Luminary Studio · Web design from Vienna">
+  <meta property="og:description" content="Custom websites for local businesses, practices and start-ups. Hand-coded and personally looked after.">
+  <meta property="og:url" content="https://www.luminary-studio.at/en/">
+  <meta property="og:image" content="https://www.luminary-studio.at/assets/logo/og-tageslicht.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/assets/fonts/Commissioner-Flare.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/Commissioner-Text.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+  /* Sonnenhöhe über Wien, damit die Seite sofort im richtigen Licht erscheint */
+  (function(w,d){
+    var R=Math.PI/180;
+    w.sunAt=function(ms){
+      var n=ms/864e5-10957.5,L=280.46+.9856474*n,g=(357.528+.9856003*n)*R,
+      l=(L+1.915*Math.sin(g)+.02*Math.sin(2*g))*R,e=23.439*R,
+      dec=Math.asin(Math.sin(e)*Math.sin(l)),ra=Math.atan2(Math.cos(e)*Math.sin(l),Math.cos(l)),
+      h=(280.46062+360.98564737*n+16.3725)*R-ra,p=48.2085*R;
+      return{alt:Math.asin(Math.sin(p)*Math.sin(dec)+Math.cos(p)*Math.cos(dec)*Math.cos(h))/R,
+      ha:Math.atan2(Math.sin(h),Math.cos(h))/R};
+    };
+    w.setLight=function(m){
+      d.documentElement.setAttribute("data-light",m);
+      var t=d.querySelector('meta[name="theme-color"]');if(t)t.content=m==="day"?"#e3eaf0":"#0a1628";
+    };
+    var t=Date.now();try{var s=sessionStorage.getItem("licht");if(s)t=+s}catch(e){}
+    w.lightTime=t;w.setLight(sunAt(t).alt>-1?"day":"night");d.documentElement.classList.add("js");
+  })(window,document);
+  </script>
+  <link rel="stylesheet" href="/css/style.css?v=eb9ab912">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://www.luminary-studio.at/#studio",
+      "name": "Luminary Studio",
+      "slogan": "Where vision meets light.",
+      "description": "Webdesign-Studio in Wien: individuelle Websites für Betriebe, Praxen und Start-ups.",
+      "founder": { "@type": "Person", "name": "Beshr Alkhabour" },
+      "areaServed": ["Wien", "Österreich", "Deutschland"],
+      "sameAs": ["https://www.instagram.com/luminary.studio1/"],
+      "url": "https://www.luminary-studio.at/",
+      "image": "https://www.luminary-studio.at/assets/logo/og-tageslicht.png",
+      "logo": "https://www.luminary-studio.at/assets/logo/apple-touch-icon.png",
+      "email": "info@luminary-studio.at",
+      "telephone": "+43 681 20491565",
+      "knowsLanguage": ["de", "en"],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Handelskai 214",
+        "postalCode": "1020",
+        "addressLocality": "Wien",
+        "addressCountry": "AT"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.luminary-studio.at/#website",
+      "url": "https://www.luminary-studio.at/",
+      "name": "Luminary Studio",
+      "inLanguage": ["de-AT", "en"],
+      "publisher": { "@id": "https://www.luminary-studio.at/#studio" }
+    }
+  ]
+}
+</script>
+</head>
+<body class="home">
+<a class="skip" href="#inhalt">Skip to content</a>
+<header class="head" id="kopf">
+  <div class="wrap head-in">
+    <a href="/en/" class="logo" aria-label="Luminary Studio, home"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 14.6 9.4 23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6Z"></path></svg>
+<span>Luminary Studio</span></a>
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a href="/en/#projekte">Work</a>
+      <a href="/en/#leistungen">Services</a>
+      <a href="/en/#prozess">Process</a>
+      <a href="/en/#preise">Pricing</a>
+      <a href="/en/#ueber-uns">About</a>
+      <a href="/en/#faq">Questions</a>
+    </nav>
+    <div class="head-act">
+      <a class="lang" href="/" hreflang="de" lang="de" aria-label="Zur deutschen Version">DE</a>
+      <a class="btn btn-s" href="/en/#kontakt">Start a project</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+<main id="inhalt" tabindex="-1">
+<section class="hero">
+  <div class="hero-wall" aria-hidden="true">
+    <div class="hang hang-a"><picture><source srcset="/assets/work/msh.avif" type="image/avif"><img src="/assets/work/msh.webp" width="1200" height="750" alt="" fetchpriority="low"></picture></div>
+    <div class="hang hang-b"><picture><source srcset="/assets/work/kornfeld-handy.avif" type="image/avif"><img src="/assets/work/kornfeld-handy.webp" width="520" height="1125" alt="" fetchpriority="low"></picture></div>
+    <div class="hang hang-c"><picture><source srcset="/assets/work/fluxa.avif" type="image/avif"><img src="/assets/work/fluxa.webp" width="1200" height="750" alt="" fetchpriority="low"></picture></div>
+  </div>
+  <canvas class="hero-light" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="hero-txt">
+      <h1>Web design &amp; SEO from Vienna: websites that get found.</h1>
+      <p class="lead">We design and build websites for local businesses, practices and start-ups. Without page builders, fast on a phone, and looked after by one person from the first conversation to launch.</p>
+      <div class="hero-cta">
+        <a class="btn btn-l" href="/en/#kontakt">Start a project</a>
+        <a class="txt" href="/en/#website-check">Or get a free website check</a>
+      </div>
+    </div>
+    <div class="sun" hidden>
+      <div class="sun-top"><output for="sonne"></output><label for="sonne">Move the sun</label></div>
+      <div class="sun-arc">
+        <svg viewBox="0 0 360 92" aria-hidden="true"><path class="sun-hor" d="M0 56H360"></path><path class="sun-path"></path><g class="sun-dot"><path d="M0-13 3.1-3.1 13 0 3.1 3.1 0 13-3.1 3.1-13 0-3.1-3.1Z"></path></g></svg>
+        <input type="range" id="sonne" min="0" max="1439" step="5" value="720">
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sec" id="projekte">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2>Selected work</h2>
+      <p>A client project, our own product and two concepts. What was commissioned and what was not is stated on each one.</p>
+    </div>
+    <div class="work">
+  <a class="tile tile-wide t-msh" href="/en/projekte/msh-photovoltaik.html">
+    <div class="tile-txt">
+      <h3>MSH Photovoltaik</h3>
+      <p class="tag">Client, Bremen</p>
+      <p>A family business that installs solar systems. The site shows on the first screen what MSH does and leads to one action: the installation request.</p>
+      <span class="more"><span>Read the case study</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</span>
+    </div>
+    <div class="screens">
+      <div class="scr scr-d"><picture><source srcset="/assets/work/msh-lang.avif" type="image/avif"><img src="/assets/work/msh-lang.webp" width="1200" height="2300" loading="lazy" decoding="async" alt="MSH Photovoltaik website with the headline “Photovoltaik-Montage aus Bremen”"></picture></div>
+      <div class="scr scr-m"><picture><source srcset="/assets/work/msh-handy.avif" type="image/avif"><img src="/assets/work/msh-handy.webp" width="520" height="1125" loading="lazy" decoding="async" alt="The same website on a phone"></picture></div>
+    </div>
+  </a>
+  <a class="tile t-korn" href="https://kornfeld-b-ckerei.vercel.app/" target="_blank" rel="noopener">
+    <div class="tile-txt">
+      <h3>Bäckerei Kornfeld</h3>
+      <p class="tag">Concept, fictional business</p>
+      <p>Three branches, a full menu and a digital stamp card. Built to show what a food business site can do.</p>
+      <span class="more"><span>Open the live demo</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</span>
+    </div>
+    <div class="screens"><div class="scr scr-d"><picture><source srcset="/assets/work/kornfeld-lang.avif" type="image/avif"><img src="/assets/work/kornfeld-lang.webp" width="1200" height="2300" loading="lazy" decoding="async" alt="Concept website for the Kornfeld bakery"></picture></div></div>
+  </a>
+  <a class="tile t-klein" href="/en/projekte/kleintierkardiologie.html">
+    <div class="tile-txt">
+      <h3>Kleintierkardiologie</h3>
+      <p class="tag">Redesign concept, not commissioned</p>
+      <p>How a specialist veterinary practice in Vienna could speak to worried pet owners and referring vets on one site.</p>
+      <span class="more"><span>Read about the concept</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</span>
+    </div>
+    <div class="screens"><div class="scr scr-d"><picture><source srcset="/assets/work/kleintier-lang.avif" type="image/avif"><img src="/assets/work/kleintier-lang.webp" width="1200" height="1900" loading="lazy" decoding="async" alt="Redesign concept for a veterinary cardiology practice"></picture></div></div>
+  </a>
+  <a class="tile tile-wide tile-flip t-fluxa" href="/en/projekte/fluxa.html">
+    <div class="tile-txt">
+      <h3>Fluxa</h3>
+      <p class="tag">Our own product, web app</p>
+      <p>A budgeting app that divides your income before the month begins. Works offline, needs no account, keeps all data on the device.</p>
+      <span class="more"><span>Read the case study</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</span>
+    </div>
+    <div class="screens">
+      <div class="scr scr-d scr-fix"><picture><source srcset="/assets/work/fluxa.avif" type="image/avif"><img src="/assets/work/fluxa.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Fluxa product page"></picture></div>
+      <div class="scr scr-m"><picture><source srcset="/assets/work/fluxa-handy.avif" type="image/avif"><img src="/assets/work/fluxa-handy.webp" width="451" height="976" loading="lazy" decoding="async" alt="Monthly plan in the Fluxa app: €2,300 split across fixed costs, everyday spending and savings"></picture></div>
+    </div>
+  </a>
+</div>
+    <a class="txt all" href="/en/projekte.html">View all projects</a>
+  </div>
+</section>
+<section class="sec voices" id="kundenstimmen" aria-labelledby="h-stimmen">
+  <div class="wrap">
+    <h2 class="sr" id="h-stimmen">What our clients say</h2>
+    <figure class="voice">
+      <blockquote>“Since the website went live, learner drivers sign up straight through the page. No more endless phone calls. Modern, clear, and tailored exactly to us.”</blockquote>
+      <figcaption>Fahrschule Grand, <span>driving school in Vienna</span></figcaption>
+    </figure>
+    <figure class="voice voice-s">
+      <blockquote>“Our new landing page finally brings in enquiries that actually fit. Clearly structured, quick to load, exactly the trustworthy presence that photovoltaics needs.”</blockquote>
+      <figcaption>MSH Photovoltaik, Bremen</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="check" id="website-check">
+  <div class="wrap check-in">
+    <div>
+      <h2>What do customers see when they open your website on a phone?</h2>
+      <p>Send us the address. We look at your site on a phone and on Google and send you three concrete improvements, usually within 24 hours. It costs nothing, and you can implement them without us.</p>
+    </div>
+    <form class="check-f" id="check-form" action="/#kontakt" novalidate>
+      <label for="check-url">Address of your website</label>
+      <div class="check-row">
+        <input type="text" id="check-url" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" placeholder="www.your-website.com">
+        <button class="btn btn-l" type="submit">Request the check</button>
+      </div>
+      <p class="check-e" id="check-err" role="alert"></p>
+    </form>
+  </div>
+</section>
+<section class="sec" id="leistungen">
+  <div class="wrap split">
+    <div class="split-h">
+      <h2>Web design, development and branding from Vienna</h2>
+      <p>Everything a website needs, from the first draft to support after launch.</p>
+    </div>
+    <div class="serv">
+      <article>
+        <h3>Webdesign</h3>
+        <p>Every site is designed for your business instead of being adapted from a template. Structure and copy follow what your customers are looking for.</p>
+      </article>
+      <article>
+        <h3>Development</h3>
+        <p>Hand-coded, not assembled in a page builder. That keeps sites lean, fast and easy to use on a phone.</p>
+        <div class="gauge" id="messung" hidden>
+          <p>This page, just now, on your device:</p>
+          <dl>
+            <div><dt>First text visible after</dt><dd data-m="fcp"></dd></div>
+            <div><dt>Data transferred so far</dt><dd data-m="kb"></dd></div>
+            <div><dt>Third-party servers contacted</dt><dd data-m="ext"></dd></div>
+          </dl>
+        </div>
+      </article>
+      <article>
+        <h3>Branding</h3>
+        <p>Logo, colours and typefaces that work together and look consistent on your website, business cards and social media.</p>
+      </article>
+      <article>
+        <h3>SEO &amp; performance</h3>
+        <p>A clean page structure, meaningful titles and short load times: the groundwork for being found on Google.</p>
+      </article>
+      <article>
+        <h3>Care &amp; support</h3>
+        <p>Updates, backups and small changes after launch. You send us a message, we take care of it.</p>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="sec proc" id="prozess">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2>How a project works</h2>
+      <p>A one-pager is usually online within two to three weeks, larger sites take four to eight. You always know what comes next.</p>
+    </div>
+    <div class="rise">
+      <div class="rise-arc" aria-hidden="true"><svg viewBox="0 0 1200 220" preserveAspectRatio="none"><path class="rise-b" d="M0 214C300 200 420 20 1200 8"></path></svg><svg class="rise-g" viewBox="0 0 1200 220" preserveAspectRatio="none"><path class="rise-f" d="M0 214C300 200 420 20 1200 8"></path></svg></div>
+      <ol>
+        <li><h3>Understand</h3><p>In a first conversation we clarify goals, audience and content. You then receive a written quote with a timeline.</p></li>
+        <li><h3>Design</h3><p>We design the structure and the look. You review the draft, and we refine it until it fits.</p></li>
+        <li><h3>Build</h3><p>We build the site and test it on phone, tablet and desktop.</p></li>
+        <li><h3>Launch</h3><p>We set up domain and hosting, prepare the site for Google and stay your point of contact.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+<section class="sec about" id="ueber-uns">
+  <div class="wrap about-in">
+    <picture class="about-pic"><source srcset="/assets/founder-duotone.avif" type="image/avif"><img src="/assets/founder-duotone.webp" width="736" height="920" loading="lazy" decoding="async" alt="Beshr Alkhabour, founder of Luminary Studio"></picture>
+    <div class="about-txt">
+      <h2>A small studio where you know who you are talking to</h2>
+      <blockquote>“With me there is no hold queue and no ticket system. You talk directly to the person who designs and builds your site.”</blockquote>
+      <p class="sign">Beshr Alkhabour, <span>founder</span></p>
+      <p>Luminary Studio is a web design studio in Vienna. We build websites for local businesses that need to do more than act as a digital business card: visitors should quickly find what they are looking for and know how to get in touch. Most recently we built the new website of a solar installation company in Bremen.</p>
+      <a class="btn btn-line" href="https://cal.com/beshr-mpnggb/erstgesprach" target="_blank" rel="noopener noreferrer">Book a 15-minute call</a>
+    </div>
+  </div>
+</section>
+<section class="sec" id="preise">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2>Prices</h2>
+      <p>Starting prices for orientation. You receive the exact quote in writing after a short conversation.</p>
+    </div>
+    <div class="offer">
+      <p class="offer-t">50&nbsp;% off for the next three projects</p>
+      <p>We are growing our portfolio. In return, we may show your project as a reference on our website. Once all three slots are taken, the regular prices apply again.</p>
+      <div class="slots"><span aria-hidden="true"><i><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 14.6 9.4 23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6Z"></path></svg>
+</i><i><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 14.6 9.4 23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6Z"></path></svg>
+</i><i><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 14.6 9.4 23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6Z"></path></svg>
+</i></span><strong>3 of 3 slots available</strong></div>
+    </div>
+    <div class="prices">
+      <article>
+        <h3>Basic</h3><p class="what">One-page website</p>
+        <p class="price"><small>from</small> € 595</p><p class="was"><span>regular price from</span> <del>€ 1.190</del></p>
+        <ul><li>Custom design, no templates</li><li>Optimised for phones</li><li>Contact form</li><li>Basic SEO setup</li></ul>
+      </article>
+      <article class="rec">
+        <h3>Pro</h3><p class="what">Multi-page website, our recommendation</p>
+        <p class="price"><small>from</small> € 1.745</p><p class="was"><span>regular price from</span> <del>€ 3.490</del></p>
+        <ul><li>Everything in Basic</li><li>Up to 8 pages</li><li>Copywriting support</li><li>Advanced SEO and performance</li><li>1 month of support after launch</li></ul>
+      </article>
+      <article>
+        <h3>Premium</h3><p class="what">Website and branding</p>
+        <p class="price"><small>from</small> € 3.450</p><p class="was"><span>regular price from</span> <del>€ 6.900</del></p>
+        <ul><li>Everything in Pro</li><li>Logo and visual identity</li><li>Online shop or booking system</li><li>3 months of support after launch</li></ul>
+      </article>
+    </div>
+    <a class="btn" href="/en/#kontakt">Request a reference slot</a>
+  </div>
+</section>
+<section class="sec" id="faq">
+  <div class="wrap split">
+    <div class="split-h"><h2>Frequently asked questions</h2></div>
+    <div class="faq-list">
+          <details class="faq-item">
+            <summary>How long does a website project take?</summary>
+            <p class="faq-body">A one-pager is typically live within 2–3 weeks, larger projects take 4–8 weeks. You get a realistic timeline before we start.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What do I need to prepare?</summary>
+            <p class="faq-body">Ideally: texts, photos and your logo. If anything is missing, we help, from copywriting to visual material.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Are there any ongoing costs?</summary>
+            <p class="faq-body">Only domain and hosting (typically €10–25 per month). Optional care packages are available if you want us to keep maintaining the site.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I edit content myself later?</summary>
+            <p class="faq-body">Yes. On request we build your site so that texts and images can be edited without technical knowledge, or we handle changes for you.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What happens after the launch?</summary>
+            <p class="faq-body">Depending on the package, support is included for 1–3 months. After that you can book our care package or take over yourself.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do you also work with clients outside Vienna?</summary>
+            <p class="faq-body">Yes. Coordination works well by phone, email or video call; that is how we work with MSH Photovoltaik in Bremen, for example. In Vienna we are happy to meet in person.</p>
+          </details>
+        </div>
+  </div>
+</section>
+<section class="sec contact" id="kontakt">
+  <div class="wrap contact-in">
+    <div class="contact-h">
+      <h2>Let’s bring your project to light.</h2>
+      <p>Five short questions, most of them answered with one click. We usually reply within 24 hours.</p>
+      <p class="direct"><span>Prefer to talk directly?</span> <a href="tel:+4368120491565">+43 681 20491565</a> <a href="mailto:info@luminary-studio.at">info@luminary-studio.at</a></p>
+    </div>
+    <form class="funnel" id="kontakt-form" action="https://formspree.io/f/xqerkzqe" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="Neue Anfrage über luminary-studio.at">
+          <div class="funnel-progress" aria-hidden="true"><span class="funnel-bar"></span></div>
+          <p class="funnel-count" aria-live="polite"></p>
+          <fieldset class="funnel-step" data-step="1">
+            <legend class="funnel-title" tabindex="-1">What can we build for you?</legend>
+            <div class="choice-grid choice-grid--icons">
+              <label class="choice"><input type="radio" name="projekt" value="Neue Website" required><span class="choice-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M3 9h18M12 12v5M9.5 14.5h5"></path></svg><span>New website</span></span></label>
+              <label class="choice"><input type="radio" name="projekt" value="Relaunch einer bestehenden Website"><span class="choice-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"></path><path d="M21 3v5h-5"></path><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"></path><path d="M3 21v-5h5"></path></svg><span>Relaunch</span></span></label>
+              <label class="choice"><input type="radio" name="projekt" value="Website + Branding"><span class="choice-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r="2.5"></circle><path d="M17 2 7 12l-4 9 9-4L22 7z"></path></svg><span>Website + branding</span></span></label>
+              <label class="choice"><input type="radio" name="projekt" value="Onlineshop oder Buchungssystem"><span class="choice-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><path d="M3 6h18M16 10a4 4 0 0 1-8 0"></path></svg><span>Shop or booking</span></span></label>
+              <label class="choice"><input type="radio" name="projekt" value="Kostenloser Website-Check"><span class="choice-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3M8 11l2 2 4-4"></path></svg><span>Free website check</span></span></label>
+              <label class="choice"><input type="radio" name="projekt" value="Etwas anderes"><span class="choice-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8 12h.01M12 12h.01M16 12h.01"></path></svg><span>Something else</span></span></label>
+            </div>
+            <div class="funnel-nav">
+              <button type="button" class="btn btn-line funnel-next" data-funnel="next">Next</button>
+        </div>
+          </fieldset>
+          <fieldset class="funnel-step" data-step="2">
+            <legend class="funnel-title" tabindex="-1">What industry are you in?</legend>
+            <div class="choice-grid">
+              <label class="choice"><input type="radio" name="branche" value="Gastronomie" required><span class="choice-box"><span>Hospitality</span></span></label>
+              <label class="choice"><input type="radio" name="branche" value="Handel / Shop"><span class="choice-box"><span>Retail / shop</span></span></label>
+              <label class="choice"><input type="radio" name="branche" value="Praxis / Gesundheit"><span class="choice-box"><span>Practice / health</span></span></label>
+              <label class="choice"><input type="radio" name="branche" value="Handwerk"><span class="choice-box"><span>Trades</span></span></label>
+              <label class="choice"><input type="radio" name="branche" value="Dienstleistung"><span class="choice-box"><span>Services</span></span></label>
+              <label class="choice"><input type="radio" name="branche" value="Start-up"><span class="choice-box"><span>Start-up</span></span></label>
+              <label class="choice"><input type="radio" name="branche" value="Andere Branche"><span class="choice-box"><span>Other</span></span></label>
+            </div>
+            <div class="funnel-nav">
+              <button type="button" class="funnel-back" data-funnel="back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg><span>Back</span></button>
+              <button type="button" class="btn btn-line funnel-next" data-funnel="next">Next</button>
+        </div>
+          </fieldset>
+          <fieldset class="funnel-step" data-step="3">
+            <legend class="funnel-title" tabindex="-1">Do you already have a website?</legend>
+            <div class="choice-grid choice-grid--2">
+              <label class="choice"><input type="radio" name="website_vorhanden" value="Ja" required><span class="choice-box"><span>Yes, I have one</span></span></label>
+              <label class="choice"><input type="radio" name="website_vorhanden" value="Nein"><span class="choice-box"><span>No, not yet</span></span></label>
+            </div>
+            <div class="form-field funnel-url">
+              <label for="cf-url">Address of your website (optional)</label>
+              <input type="text" id="cf-url" name="website_url" inputmode="url" autocomplete="url" placeholder="www.your-website.com">
+            </div>
+            <div class="funnel-nav">
+              <button type="button" class="funnel-back" data-funnel="back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg><span>Back</span></button>
+              <button type="button" class="btn btn-line funnel-next" data-funnel="next">Next</button>
+            </div>
+          </fieldset>
+          <fieldset class="funnel-step" data-step="4">
+            <legend class="funnel-title" tabindex="-1">Budget and timeframe</legend>
+            <p class="funnel-hint">A rough idea is enough. It helps us suggest a fitting package right away.</p>
+            <p class="funnel-sub">Budget</p>
+            <div class="choice-grid">
+              <label class="choice"><input type="radio" name="budget" value="bis 1.000 €" required><span class="choice-box"><span>up to €1,000</span></span></label>
+              <label class="choice"><input type="radio" name="budget" value="1.000 – 3.000 €"><span class="choice-box"><span>€1,000–3,000</span></span></label>
+              <label class="choice"><input type="radio" name="budget" value="3.000 – 7.000 €"><span class="choice-box"><span>€3,000–7,000</span></span></label>
+              <label class="choice"><input type="radio" name="budget" value="über 7.000 €"><span class="choice-box"><span>over €7,000</span></span></label>
+              <label class="choice"><input type="radio" name="budget" value="Noch offen"><span class="choice-box"><span>Not sure yet</span></span></label>
+            </div>
+            <p class="funnel-sub">Timeframe</p>
+            <div class="choice-grid">
+              <label class="choice"><input type="radio" name="zeitrahmen" value="So bald wie möglich" required><span class="choice-box"><span>As soon as possible</span></span></label>
+              <label class="choice"><input type="radio" name="zeitrahmen" value="In 1–3 Monaten"><span class="choice-box"><span>In 1–3 months</span></span></label>
+              <label class="choice"><input type="radio" name="zeitrahmen" value="Später / flexibel"><span class="choice-box"><span>Later / flexible</span></span></label>
+            </div>
+            <div class="funnel-nav">
+              <button type="button" class="funnel-back" data-funnel="back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg><span>Back</span></button>
+              <button type="button" class="btn btn-line funnel-next" data-funnel="next">Next</button>
+            </div>
+          </fieldset>
+          <fieldset class="funnel-step" data-step="5">
+            <legend class="funnel-title" tabindex="-1">How can we reach you?</legend>
+            <p class="funnel-summary" aria-live="polite"></p>
+            <div class="form-field">
+              <label for="cf-name">Name</label>
+              <input type="text" id="cf-name" name="name" autocomplete="name" required placeholder="Your name">
+            </div>
+            <div class="form-field">
+              <label for="cf-email">E-Mail</label>
+              <input type="email" id="cf-email" name="email" autocomplete="email" required placeholder="you@example.com">
+            </div>
+            <div class="form-field">
+              <label for="cf-phone">Phone (optional)</label>
+              <input type="tel" id="cf-phone" name="telefon" autocomplete="tel" placeholder="+43 …">
+            </div>
+            <div class="form-field">
+              <label for="cf-message">Anything else? (optional)</label>
+              <textarea id="cf-message" name="message" rows="3" placeholder="e.g. a website you like, or your preferred appointment"></textarea>
+            </div>
+            <div class="hp-field" aria-hidden="true">
+              <label for="cf-gotcha">Bitte leer lassen</label>
+              <input type="text" id="cf-gotcha" name="_gotcha" tabindex="-1" autocomplete="off">
+            </div>
+            <label class="form-consent">
+              <input type="checkbox" id="cf-consent" required>
+              <span>I agree that my data will be used to process my request. Details in the <a href="/datenschutz.html">privacy policy</a>.</span>
+            </label>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            <div class="funnel-nav">
+              <button type="button" class="funnel-back" data-funnel="back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg><span>Back</span></button>
+              <button type="submit" class="btn">Send request</button>
+            </div>
+          </fieldset>
+          <div class="funnel-done" hidden tabindex="-1">
+            <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m8 12.5 2.5 2.5L16 9.5"></path></svg>
+            <h3>Thank you, your request has arrived.</h3>
+            <p class="done-text done-default">The quickest next step is a short introductory call: 15 minutes, no obligation. Simply pick a time that suits you.</p>
+            <p class="done-text done-check">We will look at your website and usually get back to you with the results within 24 hours. If you would rather talk right away, you can book a short call.</p>
+            <a class="btn funnel-book" href="https://cal.com/beshr-mpnggb/erstgesprach" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg>
+              <span>Book a 15-minute call</span>
+            </a>
+            <p class="funnel-done-note">Not right now? No problem: we usually reply within 24 hours, or write to info@luminary-studio.at.</p>
+          </div>
+        </form>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <a href="/en/" class="logo" aria-label="Luminary Studio, home"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 14.6 9.4 23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6Z"></path></svg>
+<span>Luminary Studio</span></a>
+      <p>Where vision meets light.</p>
+    </div>
+    <address>
+      <a href="mailto:info@luminary-studio.at">info@luminary-studio.at</a>
+      <a href="tel:+4368120491565">+43 681 20491565</a>
+      <span>Handelskai 214, 1020 Wien</span>
+    </address>
+    <ul>
+      <li><a href="/en/projekte.html">All projects</a></li>
+      <li><a href="https://www.instagram.com/luminary.studio1/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="/impressum.html">Legal notice (German)</a></li>
+      <li><a href="/datenschutz.html">Privacy policy (German)</a></li>
+    </ul>
+    <p class="foot-c">© 2026 Luminary Studio</p>
+  </div>
+</footer>
+<script defer src="/js/main.js?v=95b4ff99"></script>
+<script defer src="/js/light.js?v=5f9d86a7"></script>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

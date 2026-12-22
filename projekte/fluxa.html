@@ -1,139 +1,147 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" data-light="day">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fluxa — Budget-Web-App (Case Study) | Luminary Studio</title>
-  <meta name="description" content="Case Study: Fluxa ist eine Budget-App von Luminary Studio, die das erwartete Monatseinkommen schon vor Monatsbeginn auf alle Kategorien aufteilt. Offline nutzbar, ohne Konto.">
-  <meta name="theme-color" content="#060D18">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fluxa: Budget-App als eigenes Produkt (Fallstudie) | Luminary Studio</title>
+  <meta name="description" content="Fallstudie: Fluxa ist eine Budget-Web-App, die das erwartete Einkommen verteilt, bevor der Monat beginnt. Konzept, Design und Entwicklung von Luminary Studio.">
   <link rel="canonical" href="https://www.luminary-studio.at/projekte/fluxa.html">
+  <link rel="alternate" hreflang="de" href="https://www.luminary-studio.at/projekte/fluxa.html">
+  <link rel="alternate" hreflang="en" href="https://www.luminary-studio.at/en/projekte/fluxa.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.luminary-studio.at/projekte/fluxa.html">
+  <meta name="theme-color" content="#e3eaf0">
   <link rel="icon" type="image/svg+xml" href="/assets/logo/favicon.svg">
   <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="Fluxa — Budget-Web-App (Case Study)">
-  <meta property="og:description" content="Eine Budget-App, die vor Monatsbeginn zeigt, wie viel für jede Kategorie bleibt. Konzept, Design und Entwicklung von Luminary Studio.">
+  <meta property="og:site_name" content="Luminary Studio">
+  <meta property="og:locale" content="de_AT">
+  <meta property="og:title" content="Fluxa: Budget-App als eigenes Produkt (Fallstudie) | Luminary Studio">
+  <meta property="og:description" content="Fallstudie: Fluxa ist eine Budget-Web-App, die das erwartete Einkommen verteilt, bevor der Monat beginnt. Konzept, Design und Entwicklung von Luminary Studio.">
   <meta property="og:url" content="https://www.luminary-studio.at/projekte/fluxa.html">
-  <meta property="og:image" content="https://www.luminary-studio.at/assets/projects/fluxa.webp">
-  <link rel="preload" href="/assets/fonts/SpaceGrotesk-700.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/assets/fonts/Inter-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/style.css">
-  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://www.luminary-studio.at/" },
-      { "@type": "ListItem", "position": 2, "name": "Projekte", "item": "https://www.luminary-studio.at/projekte.html" },
-      { "@type": "ListItem", "position": 3, "name": "Fluxa", "item": "https://www.luminary-studio.at/projekte/fluxa.html" }
-    ]
-  }
+  <meta property="og:image" content="https://www.luminary-studio.at/assets/logo/og-tageslicht.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/assets/fonts/Commissioner-Flare.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/Commissioner-Text.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+  /* Sonnenhöhe über Wien, damit die Seite sofort im richtigen Licht erscheint */
+  (function(w,d){
+    var R=Math.PI/180;
+    w.sunAt=function(ms){
+      var n=ms/864e5-10957.5,L=280.46+.9856474*n,g=(357.528+.9856003*n)*R,
+      l=(L+1.915*Math.sin(g)+.02*Math.sin(2*g))*R,e=23.439*R,
+      dec=Math.asin(Math.sin(e)*Math.sin(l)),ra=Math.atan2(Math.cos(e)*Math.sin(l),Math.cos(l)),
+      h=(280.46062+360.98564737*n+16.3725)*R-ra,p=48.2085*R;
+      return{alt:Math.asin(Math.sin(p)*Math.sin(dec)+Math.cos(p)*Math.cos(dec)*Math.cos(h))/R,
+      ha:Math.atan2(Math.sin(h),Math.cos(h))/R};
+    };
+    w.setLight=function(m){
+      d.documentElement.setAttribute("data-light",m);
+      var t=d.querySelector('meta[name="theme-color"]');if(t)t.content=m==="day"?"#e3eaf0":"#0a1628";
+    };
+    var t=Date.now();try{var s=sessionStorage.getItem("licht");if(s)t=+s}catch(e){}
+    w.lightTime=t;w.setLight(sunAt(t).alt>-1?"day":"night");d.documentElement.classList.add("js");
+  })(window,document);
   </script>
+  <link rel="stylesheet" href="/css/style.css?v=eb9ab912">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Startseite",
+      "item": "https://www.luminary-studio.at/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Projekte",
+      "item": "https://www.luminary-studio.at/projekte.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Fluxa",
+      "item": "https://www.luminary-studio.at/projekte/fluxa.html"
+    }
+  ]
+}
+</script>
 </head>
-<body>
-
-  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
-
-  <header class="site-header" id="site-header">
-    <div class="container header-inner">
-      <a href="/" class="logo" aria-label="Luminary Studio — Startseite">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="#D9A441" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <path d="M12 1 L14.6 9.4 L23 12 L14.6 14.6 L12 23 L9.4 14.6 L1 12 L9.4 9.4 Z"/>
-        </svg>
-        <span class="wordmark"><span>Luminary</span><span class="line2">Studio</span></span>
-      </a>
-
-      <nav class="main-nav" id="main-nav" aria-label="Hauptnavigation">
-        <a href="/index.html#leistungen" data-en="Services">Leistungen</a>
-        <a href="/index.html#prozess" data-en="Process">Prozess</a>
-        <a href="/index.html#ueber-uns" data-en="About">Über uns</a>
-        <a href="/projekte.html" data-en="Work">Projekte</a>
-        <a href="/index.html#preise" data-en="Pricing">Preise</a>
-        <a href="/index.html#kontakt" data-en="Contact">Kontakt</a>
-      </nav>
-
-      <div class="header-actions">
-        <button class="lang-toggle" id="lang-toggle" aria-label="Switch to English">EN</button>
-        <a href="/index.html#kontakt" class="btn btn-gold header-cta" data-en="Start a project">Projekt starten</a>
-        <button class="nav-burger" id="nav-burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="main-nav">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
+<body class="page">
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="head" id="kopf">
+  <div class="wrap head-in">
+    <a href="/" class="logo" aria-label="Luminary Studio, Startseite"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 14.6 9.4 23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6Z"></path></svg>
+<span>Luminary Studio</span></a>
+    <nav class="nav" id="nav" aria-label="Hauptnavigation">
+      <a href="/#projekte">Projekte</a>
+      <a href="/#leistungen">Leistungen</a>
+      <a href="/#prozess">Ablauf</a>
+      <a href="/#preise">Preise</a>
+      <a href="/#ueber-uns">Über uns</a>
+      <a href="/#faq">Fragen</a>
+    </nav>
+    <div class="head-act">
+      <a class="lang" href="/en/projekte/fluxa.html" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <a class="btn btn-s" href="/#kontakt">Projekt starten</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menü"><i></i><i></i></button>
     </div>
-  </header>
-
-  <main class="subpage">
-    <div class="container">
-      <nav class="breadcrumb reveal" aria-label="Brotkrümel">
-        <a href="/" data-en="Home">Startseite</a><span aria-hidden="true">/</span>
-        <a href="/projekte.html" data-en="Work">Projekte</a><span aria-hidden="true">/</span>
-        <span aria-current="page">Fluxa</span>
-      </nav>
-
-      <div class="subpage-head reveal">
-        <p class="kicker" data-en="Own product · Web app">Eigenes Produkt · Web-App</p>
-        <h1 data-en="Fluxa — a budgeting app that thinks ahead">Fluxa — eine Budget-App, die vorausdenkt</h1>
-        <p class="lead" data-en="Many budgeting apps show what you have already spent. Fluxa shows what you &lt;em&gt;can&lt;/em&gt; spend: it divides your expected monthly income across every category before the month begins. Fluxa is Luminary Studio's own product.">Viele Budget-Apps zeigen, was man bereits ausgegeben hat. Fluxa zeigt, was man ausgeben <em>kann</em>: Die App verteilt das erwartete Monatseinkommen auf alle Kategorien, bevor der Monat beginnt. Fluxa ist ein eigenes Produkt von Luminary Studio.</p>
-
-        <dl class="case-meta">
-          <div>
-            <dt data-en="Role">Rolle</dt>
-            <dd data-en="Product design &amp; engineering">Produktdesign &amp; Entwicklung</dd>
-          </div>
-          <div>
-            <dt data-en="Type">Typ</dt>
-            <dd>Progressive Web App</dd>
-          </div>
-          <div>
-            <dt data-en="Year">Jahr</dt>
-            <dd>2026</dd>
-          </div>
-        </dl>
-      </div>
-
-      <figure class="case-figure reveal">
-        <picture>
-          <source srcset="/assets/projects/fluxa.avif" type="image/avif">
-          <source srcset="/assets/projects/fluxa.webp" type="image/webp">
-          <img src="/assets/projects/fluxa.webp" alt="Startbildschirm der Fluxa-App mit erwartetem Einkommen und der Aufteilung auf Kategorien" width="736" height="460" loading="lazy">
-        </picture>
-      </figure>
-
-      <div class="case-body">
-        <h2 class="reveal" data-en="The challenge">Die Herausforderung</h2>
-        <p class="reveal" data-en="Adding up expenses after the fact is easy. The harder question comes on the first of the month: how much may each area cost, based on the income you expect? If you only look at the end of the month, the answer comes too late.">Ausgaben im Nachhinein zusammenzuzählen ist einfach. Schwieriger ist die Frage am Monatsersten: Wie viel darf jeder Bereich kosten, wenn man vom erwarteten Einkommen ausgeht? Wer erst am Monatsende nachsieht, bekommt die Antwort zu spät.</p>
-
-        <h2 class="reveal" data-en="The solution">Die Lösung</h2>
-        <p class="reveal" data-en="You enter what you expect to earn this month. Before the month starts, Fluxa divides that income across every category you keep — fixed commitments protected, the things you said matter least trimmed first. The allocation always balances to the last euro.">Nutzer geben ein, welches Einkommen sie im Monat erwarten. Noch bevor der Monat beginnt, teilt Fluxa diesen Betrag auf alle Kategorien auf. Fixkosten sind geschützt, Kategorien mit niedriger Priorität werden zuerst gekürzt. Die Aufteilung geht immer bis auf den letzten Euro auf.</p>
-
-        <h2 class="reveal" data-en="How it works: the wave engine">Wie es funktioniert: das Wellen-Prinzip</h2>
-        <p class="reveal" data-en="Income is funded in waves. Each wave is filled before the next one sees a cent, and within a wave the floors are covered first. A category is only ever cut after everything below it has already been cut to the bone — so rent and insurance never move while lifestyle absorbs a shortfall.">Das Einkommen wird in Wellen verteilt. Jede Welle wird vollständig gefüllt, bevor die nächste einen Cent sieht — und innerhalb einer Welle zuerst die Mindestbeträge. Eine Kategorie wird erst gekürzt, wenn alles darunter schon bis aufs Minimum gekürzt ist. So bleiben Miete und Versicherung unangetastet, während der Lifestyle einen Engpass abfedert.</p>
-
-        <h2 class="reveal" data-en="Built as a real product">Als echtes Produkt gebaut</h2>
-        <p class="reveal" data-en="Fluxa is a Progressive Web App. It installs on iOS and Android, works offline, needs no account and stores all data on the device only. Concept, design and development, including the allocation algorithm, were done by Luminary Studio.">Fluxa ist eine Progressive Web App. Sie lässt sich auf iOS und Android installieren, funktioniert offline, braucht kein Konto und speichert alle Daten nur auf dem Gerät. Konzept, Design und Programmierung, einschließlich des Aufteilungs-Algorithmus, stammen von Luminary Studio.</p>
-        <ul class="case-highlights reveal">
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Installs on iOS &amp; Android, works offline">Installierbar auf iOS &amp; Android, offline nutzbar</span></li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-en="No account, data stays on the device (privacy by design)">Kein Konto, Daten bleiben auf dem Gerät (Privacy by Design)</span></li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Allocation balances to the last euro, every time">Aufteilung geht jedes Mal bis auf den letzten Euro auf</span></li>
-        </ul>
-
-        <div class="case-cta reveal">
-          <a href="https://fluxa-topaz.vercel.app/" class="btn btn-gold" target="_blank" rel="noopener noreferrer" data-en="View the live app">Live-App ansehen</a>
-          <a href="/index.html#kontakt" class="btn btn-ghost" data-en="Request a similar project">Ähnliches Projekt anfragen</a>
-        </div>
-      </div>
+  </div>
+</header>
+<main id="inhalt" tabindex="-1">
+<div class="wrap">
+<div class="top"><nav class="crumb" aria-label="Brotkrümel"><a href="/">Startseite</a><span aria-hidden="true">/</span><a href="/projekte.html">Projekte</a><span aria-hidden="true">/</span><span aria-current="page">Fluxa</span></nav>
+<h1>Fluxa: eine Budget-App, die vorausdenkt</h1>
+<p class="lead">Viele Budget-Apps zeigen, was man bereits ausgegeben hat. Fluxa zeigt, was man ausgeben kann: Die App verteilt das erwartete Monatseinkommen auf alle Kategorien, bevor der Monat beginnt. Fluxa ist ein eigenes Produkt von Luminary Studio.</p>
+</div>
+<div class="stage t-fluxa"><div class="screens"><div class="scr scr-d scr-fix"><picture><source srcset="/assets/work/fluxa.avif" type="image/avif"><img src="/assets/work/fluxa.webp" width="1200" height="750" alt="Produktseite von Fluxa"></picture></div><div class="scr scr-m"><picture><source srcset="/assets/work/fluxa-handy.avif" type="image/avif"><img src="/assets/work/fluxa-handy.webp" width="451" height="976" alt="Monatsplan in der Fluxa-App"></picture></div></div></div>
+<div class="case">
+<dl class="facts"><div><dt>Rolle</dt><dd>Produktdesign und Entwicklung</dd></div><div><dt>Typ</dt><dd>Progressive Web App</dd></div><div><dt>Jahr</dt><dd>2026</dd></div></dl>
+<div class="case-b">
+<h2>Die Herausforderung</h2>
+<p>Ausgaben im Nachhinein zusammenzuzählen ist einfach. Schwieriger ist die Frage am Monatsersten: Wie viel darf jeder Bereich kosten, wenn man vom erwarteten Einkommen ausgeht? Wer erst am Monatsende nachsieht, bekommt die Antwort zu spät.</p>
+<h2>Die Lösung</h2>
+<p>Nutzer geben ein, welches Einkommen sie im Monat erwarten. Noch bevor der Monat beginnt, teilt Fluxa diesen Betrag auf alle Kategorien auf. Fixkosten sind geschützt, Kategorien mit niedriger Priorität werden zuerst gekürzt. Die Aufteilung geht immer bis auf den letzten Euro auf.</p>
+<h2>Wie es funktioniert: das Wellenprinzip</h2>
+<p>Das Einkommen wird in Wellen verteilt. Jede Welle wird vollständig gefüllt, bevor die nächste einen Cent sieht – und innerhalb einer Welle zuerst die Mindestbeträge. Eine Kategorie wird erst gekürzt, wenn alles darunter schon bis aufs Minimum gekürzt ist. So bleiben Miete und Versicherung unangetastet, während der Lifestyle einen Engpass abfedert.</p>
+<h2>Als echtes Produkt gebaut</h2>
+<p>Fluxa ist eine Progressive Web App. Sie lässt sich auf iOS und Android installieren, funktioniert offline, braucht kein Konto und speichert alle Daten nur auf dem Gerät. Konzept, Design und Programmierung, einschließlich des Aufteilungs-Algorithmus, stammen von Luminary Studio.</p>
+<ul>
+<li><span>Installierbar auf iOS &amp; Android, offline nutzbar</span></li>
+<li><span>Kein Konto, Daten bleiben auf dem Gerät (Privacy by Design)</span></li>
+<li><span>Aufteilung geht jedes Mal bis auf den letzten Euro auf</span></li>
+</ul>
+<div class="case-cta"><a class="btn" href="/#kontakt">Ähnliches Projekt anfragen</a><a class="txt" href="https://fluxa-topaz.vercel.app/" target="_blank" rel="noopener noreferrer">Live-App ansehen</a></div>
+</div></div></div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <a href="/" class="logo" aria-label="Luminary Studio, Startseite"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 14.6 9.4 23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6Z"></path></svg>
+<span>Luminary Studio</span></a>
+      <p>Where vision meets light.</p>
     </div>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-bottom">
-        <span data-en="© 2026 Luminary Studio. All rights reserved.">© 2026 Luminary Studio. Alle Rechte vorbehalten.</span>
-        <span><a href="/projekte.html" data-en="All projects">Alle Projekte</a> · <a href="/">Startseite</a></span>
-      </div>
-    </div>
-  </footer>
-
-  <script src="/js/main.js"></script>
+    <address>
+      <a href="mailto:info@luminary-studio.at">info@luminary-studio.at</a>
+      <a href="tel:+4368120491565">+43 681 20491565</a>
+      <span>Handelskai 214, 1020 Wien</span>
+    </address>
+    <ul>
+      <li><a href="/projekte.html">Alle Projekte</a></li>
+      <li><a href="https://www.instagram.com/luminary.studio1/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="/impressum.html">Impressum</a></li>
+      <li><a href="/datenschutz.html">Datenschutz</a></li>
+    </ul>
+    <p class="foot-c">© 2026 Luminary Studio</p>
+  </div>
+</footer>
+<script defer src="/js/main.js?v=95b4ff99"></script>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

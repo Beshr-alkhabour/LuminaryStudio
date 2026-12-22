@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://www.luminary-studio.at/#studio",
+      "name": "Luminary Studio",
+      "slogan": "Where vision meets light.",
+      "description": "Webdesign-Studio in Wien: individuelle Websites für Betriebe, Praxen und Start-ups.",
+      "founder": { "@type": "Person", "name": "Beshr Alkhabour" },
+      "areaServed": ["Wien", "Österreich", "Deutschland"],
+      "sameAs": ["https://www.instagram.com/luminary.studio1/"],
+      "url": "https://www.luminary-studio.at/",
+      "image": "https://www.luminary-studio.at/assets/logo/og-tageslicht.png",
+      "logo": "https://www.luminary-studio.at/assets/logo/apple-touch-icon.png",
+      "email": "info@luminary-studio.at",
+      "telephone": "+43 681 20491565",
+      "knowsLanguage": ["de", "en"],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Handelskai 214",
+        "postalCode": "1020",
+        "addressLocality": "Wien",
+        "addressCountry": "AT"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.luminary-studio.at/#website",
+      "url": "https://www.luminary-studio.at/",
+      "name": "Luminary Studio",
+      "inLanguage": ["de-AT", "en"],
+      "publisher": { "@id": "https://www.luminary-studio.at/#studio" }
+    }
+  ]
+}

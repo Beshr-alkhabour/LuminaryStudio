@@ -1,0 +1,8 @@
+{
+  "name": "luminary-generator",
+  "private": true,
+  "type": "module",
+  "description": "Erzeugt die deutschen und englischen HTML-Seiten aus /src",
+  "scripts": { "generate": "node generate.mjs" },
+  "dependencies": { "node-html-parser": "^7.0.1" }
+}

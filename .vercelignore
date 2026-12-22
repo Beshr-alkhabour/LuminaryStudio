@@ -1,0 +1,11 @@
+# Quellen und nicht verwendete Dateien nicht ausliefern
+src
+scripts
+docs
+marketing
+CLAUDE.md
+assets/hero.mp4
+assets/founder.jpg
+assets/founderv2.png
+assets/fonts/Inter-*
+assets/fonts/SpaceGrotesk-*

@@ -1,0 +1,203 @@
+<!--meta
+{
+  "title": "Webdesign Wien: Website erstellen lassen | Luminary Studio",
+  "description": "Webdesign-Studio in Wien: individuelle Websites für Betriebe, Praxen und Start-ups. Von Hand programmiert, mobil optimiert und persönlich betreut.",
+  "ogtitle": "Luminary Studio · Webdesign aus Wien",
+  "ogdesc": "Individuelle Websites für Betriebe, Praxen und Start-ups. Von Hand programmiert und persönlich betreut.",
+  "ld": "business.json", "hero": true, "bodyclass": "home", "lastmod": "2026-12-22",
+  "en": {
+    "title": "Web design in Vienna: websites for local businesses | Luminary Studio",
+    "description": "Web design studio in Vienna: custom websites for local businesses, practices and start-ups. Hand-coded, built for phones and personally looked after.",
+    "ogtitle": "Luminary Studio · Web design from Vienna",
+    "ogdesc": "Custom websites for local businesses, practices and start-ups. Hand-coded and personally looked after."
+  }
+}
+-->
+<section class="hero">
+  <div class="hero-wall" aria-hidden="true">
+    <div class="hang hang-a"><picture><source srcset="/assets/work/msh.avif" type="image/avif"><img src="/assets/work/msh.webp" width="1200" height="750" alt="" fetchpriority="low"></picture></div>
+    <div class="hang hang-b"><picture><source srcset="/assets/work/kornfeld-handy.avif" type="image/avif"><img src="/assets/work/kornfeld-handy.webp" width="520" height="1125" alt="" fetchpriority="low"></picture></div>
+    <div class="hang hang-c"><picture><source srcset="/assets/work/fluxa.avif" type="image/avif"><img src="/assets/work/fluxa.webp" width="1200" height="750" alt="" fetchpriority="low"></picture></div>
+  </div>
+  <canvas class="hero-light" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="hero-txt">
+      <h1 data-en="Web design &amp;amp; SEO from Vienna: websites that get found.">Webdesign &amp; SEO aus Wien: Websites, die gefunden werden.</h1>
+      <p class="lead" data-en="We design and build websites for local businesses, practices and start-ups. Without page builders, fast on a phone, and looked after by one person from the first conversation to launch.">Wir gestalten und programmieren Websites für Betriebe, Praxen und Start-ups. Ohne Baukasten, schnell am Handy und vom ersten Gespräch bis zum Launch von einer Person betreut.</p>
+      <div class="hero-cta">
+        <a class="btn btn-l" href="/#kontakt" data-en="Start a project">Projekt starten</a>
+        <a class="txt" href="/#website-check" data-en="Or get a free website check">Oder kostenlos Ihre Website prüfen lassen</a>
+      </div>
+    </div>
+    <div class="sun" hidden>
+      <div class="sun-top"><output for="sonne"></output><label for="sonne" data-en="Move the sun">Sonne verschieben</label></div>
+      <div class="sun-arc">
+        <svg viewBox="0 0 360 92" aria-hidden="true"><path class="sun-hor" d="M0 56H360"/><path class="sun-path"/><g class="sun-dot"><path d="M0-13 3.1-3.1 13 0 3.1 3.1 0 13-3.1 3.1-13 0-3.1-3.1Z"/></g></svg>
+        <input type="range" id="sonne" min="0" max="1439" step="5" value="720">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="projekte">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2 data-en="Selected work">Ausgewählte Arbeiten</h2>
+      <p data-en="A client project, our own product and two concepts. What was commissioned and what was not is stated on each one.">Ein Kundenprojekt, ein eigenes Produkt und zwei Konzepte. Was davon beauftragt war und was nicht, steht jeweils dabei.</p>
+    </div>
+    {{>projects}}
+    <a class="txt all" href="/projekte.html" data-en="View all projects">Alle Projekte ansehen</a>
+  </div>
+</section>
+
+<section class="sec voices" id="kundenstimmen" aria-labelledby="h-stimmen">
+  <div class="wrap">
+    <h2 class="sr" id="h-stimmen" data-en="What our clients say">Was unsere Kunden sagen</h2>
+    <figure class="voice">
+      <blockquote data-en="“Since the website went live, learner drivers sign up straight through the page. No more endless phone calls. Modern, clear, and tailored exactly to us.”">„Seit die Website online ist, melden sich Fahrschüler direkt über die Seite an, kein ständiges Telefonieren mehr. Modern, übersichtlich und genau auf uns zugeschnitten.“</blockquote>
+      <figcaption>Fahrschule Grand, <span data-en="driving school in Vienna">Wien</span></figcaption>
+    </figure>
+    <figure class="voice voice-s">
+      <blockquote data-en="“Our new landing page finally brings in enquiries that actually fit. Clearly structured, quick to load, exactly the trustworthy presence that photovoltaics needs.”">„Unsere neue Landing Page bringt endlich Anfragen, die wirklich passen. Klar strukturiert, schnell geladen, genau der seriöse Auftritt, den man für Photovoltaik braucht.“</blockquote>
+      <figcaption>MSH Photovoltaik, Bremen</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="check" id="website-check">
+  <div class="wrap check-in">
+    <div>
+      <h2 data-en="What do customers see when they open your website on a phone?">Was sehen Ihre Kunden, wenn sie Ihre Website am Handy öffnen?</h2>
+      <p data-en="Send us the address. We look at your site on a phone and on Google and send you three concrete improvements, usually within 24 hours. It costs nothing, and you can implement them without us.">Schicken Sie uns die Adresse. Wir sehen uns Ihre Seite am Handy und bei Google an und schicken Ihnen drei konkrete Verbesserungen, in der Regel innerhalb von 24 Stunden. Das kostet nichts, und Sie können sie auch ohne uns umsetzen.</p>
+    </div>
+    <form class="check-f" id="check-form" action="/#kontakt" novalidate>
+      <label for="check-url" data-en="Address of your website">Adresse Ihrer Website</label>
+      <div class="check-row">
+        <input type="text" id="check-url" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" placeholder="www.ihre-website.at" data-en-placeholder="www.your-website.com">
+        <button class="btn btn-l" type="submit" data-en="Request the check">Check anfragen</button>
+      </div>
+      <p class="check-e" id="check-err" role="alert"></p>
+    </form>
+  </div>
+</section>
+
+<section class="sec" id="leistungen">
+  <div class="wrap split">
+    <div class="split-h">
+      <h2 data-en="Web design, development and branding from Vienna">Webdesign, Entwicklung und Branding aus Wien</h2>
+      <p data-en="Everything a website needs, from the first draft to support after launch.">Alles, was eine Website braucht, vom ersten Entwurf bis zur Betreuung nach dem Start.</p>
+    </div>
+    <div class="serv">
+      <article>
+        <h3>Webdesign</h3>
+        <p data-en="Every site is designed for your business instead of being adapted from a template. Structure and copy follow what your customers are looking for.">Jede Seite wird für Ihren Betrieb entworfen, nicht aus einer Vorlage angepasst. Aufbau und Texte richten sich danach, was Ihre Kunden suchen.</p>
+      </article>
+      <article>
+        <h3 data-en="Development">Entwicklung</h3>
+        <p data-en="Hand-coded, not assembled in a page builder. That keeps sites lean, fast and easy to use on a phone.">Von Hand programmiert, nicht im Baukasten zusammengestellt. Das hält die Seiten schlank, schnell und am Handy gut bedienbar.</p>
+        <div class="gauge" id="messung" hidden>
+          <p data-en="This page, just now, on your device:">Diese Seite, gerade eben, auf Ihrem Gerät:</p>
+          <dl>
+            <div><dt data-en="First text visible after">Erster Text sichtbar nach</dt><dd data-m="fcp"></dd></div>
+            <div><dt data-en="Data transferred so far">Bisher geladene Daten</dt><dd data-m="kb"></dd></div>
+            <div><dt data-en="Third-party servers contacted">Kontaktierte fremde Server</dt><dd data-m="ext"></dd></div>
+          </dl>
+        </div>
+      </article>
+      <article>
+        <h3>Branding</h3>
+        <p data-en="Logo, colours and typefaces that work together and look consistent on your website, business cards and social media.">Logo, Farben und Schriften, die zusammenpassen und auf Website, Visitenkarte und Social Media einheitlich wirken.</p>
+      </article>
+      <article>
+        <h3 data-en="SEO &amp;amp; performance">SEO &amp; Performance</h3>
+        <p data-en="A clean page structure, meaningful titles and short load times: the groundwork for being found on Google.">Saubere Seitenstruktur, aussagekräftige Titel und kurze Ladezeiten: die Grundlage, damit Ihre Seite bei Google gefunden wird.</p>
+      </article>
+      <article>
+        <h3 data-en="Care &amp;amp; support">Wartung &amp; Support</h3>
+        <p data-en="Updates, backups and small changes after launch. You send us a message, we take care of it.">Updates, Backups und kleine Änderungen nach dem Launch. Sie schreiben uns, wir kümmern uns darum.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec proc" id="prozess">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2 data-en="How a project works">So läuft ein Projekt ab</h2>
+      <p data-en="A one-pager is usually online within two to three weeks, larger sites take four to eight. You always know what comes next.">Ein Onepager ist in der Regel in zwei bis drei Wochen online, größere Seiten brauchen vier bis acht. Sie wissen jederzeit, was als Nächstes kommt.</p>
+    </div>
+    <div class="rise">
+      <div class="rise-arc" aria-hidden="true"><svg viewBox="0 0 1200 220" preserveAspectRatio="none"><path class="rise-b" d="M0 214C300 200 420 20 1200 8"/></svg><svg class="rise-g" viewBox="0 0 1200 220" preserveAspectRatio="none"><path class="rise-f" d="M0 214C300 200 420 20 1200 8"/></svg></div>
+      <ol>
+        <li><h3 data-en="Understand">Verstehen</h3><p data-en="In a first conversation we clarify goals, audience and content. You then receive a written quote with a timeline.">In einem ersten Gespräch klären wir Ziele, Zielgruppe und Inhalte. Danach erhalten Sie ein schriftliches Angebot mit Zeitplan.</p></li>
+        <li><h3 data-en="Design">Gestalten</h3><p data-en="We design the structure and the look. You review the draft, and we refine it until it fits.">Wir entwerfen Aufbau und Design. Sie sehen den Entwurf, geben Feedback, und wir überarbeiten ihn, bis er passt.</p></li>
+        <li><h3 data-en="Build">Entwickeln</h3><p data-en="We build the site and test it on phone, tablet and desktop.">Wir programmieren die Seite und testen sie auf Handy, Tablet und Desktop.</p></li>
+        <li><h3>Launch</h3><p data-en="We set up domain and hosting, prepare the site for Google and stay your point of contact.">Wir richten Domain und Hosting ein, bereiten die Seite für Google vor und bleiben danach für Sie erreichbar.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec about" id="ueber-uns">
+  <div class="wrap about-in">
+    <picture class="about-pic"><source srcset="/assets/founder-duotone.avif" type="image/avif"><img src="/assets/founder-duotone.webp" width="736" height="920" loading="lazy" decoding="async" alt="Beshr Alkhabour, Gründer von Luminary Studio" data-en-alt="Beshr Alkhabour, founder of Luminary Studio"></picture>
+    <div class="about-txt">
+      <h2 data-en="A small studio where you know who you are talking to">Ein kleines Studio, bei dem Sie wissen, mit wem Sie sprechen</h2>
+      <blockquote data-en="“With me there is no hold queue and no ticket system. You talk directly to the person who designs and builds your site.”">„Bei mir gibt es keine Warteschleife und kein Ticketsystem. Sie sprechen direkt mit der Person, die Ihre Seite gestaltet und umsetzt.“</blockquote>
+      <p class="sign">Beshr Alkhabour, <span data-en="founder">Gründer</span></p>
+      <p data-en="Luminary Studio is a web design studio in Vienna. We build websites for local businesses that need to do more than act as a digital business card: visitors should quickly find what they are looking for and know how to get in touch. Most recently we built the new website of a solar installation company in Bremen.">Luminary Studio ist ein Webdesign-Studio in Wien. Wir bauen Websites für lokale Betriebe, die mehr leisten sollen als eine digitale Visitenkarte: Besucher sollen schnell finden, was sie suchen, und wissen, wie sie Kontakt aufnehmen. Zuletzt ist so der neue Auftritt eines Photovoltaik-Betriebs in Bremen entstanden.</p>
+      <a class="btn btn-line" href="https://cal.com/beshr-mpnggb/erstgesprach" target="_blank" rel="noopener noreferrer" data-en="Book a 15-minute call">15 Minuten Erstgespräch buchen</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="preise">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2 data-en="Prices">Preise</h2>
+      <p data-en="Starting prices for orientation. You receive the exact quote in writing after a short conversation.">Richtpreise zur Orientierung. Das genaue Angebot bekommen Sie nach einem kurzen Gespräch schriftlich.</p>
+    </div>
+    <div class="offer">
+      <p class="offer-t" data-en="50&amp;nbsp;% off for the next three projects">50&nbsp;% Rabatt für die nächsten drei Projekte</p>
+      <p data-en="We are growing our portfolio. In return, we may show your project as a reference on our website. Once all three slots are taken, the regular prices apply again.">Wir bauen unser Portfolio aus. Im Gegenzug dürfen wir Ihr Projekt als Referenz auf unserer Website zeigen. Sind alle drei Plätze vergeben, gelten wieder die regulären Preise.</p>
+      <!-- Freie Plätze hier pflegen: vergebener Platz = class="gone", Text darunter anpassen (DE + data-en). Danach neu generieren. -->
+      <div class="slots"><span aria-hidden="true"><i>{{>spark}}</i><i>{{>spark}}</i><i>{{>spark}}</i></span><strong data-en="3 of 3 slots available">Noch 3 von 3 Plätzen frei</strong></div>
+    </div>
+    <div class="prices">
+      <article>
+        <h3>Basic</h3><p class="what" data-en="One-page website">Onepager-Website</p>
+        <p class="price"><small data-en="from">ab</small> € 595</p><p class="was"><span data-en="regular price from">regulär ab</span> <del>€ 1.190</del></p>
+        <ul><li data-en="Custom design, no templates">Individuelles Design, keine Templates</li><li data-en="Optimised for phones">Für das Handy optimiert</li><li data-en="Contact form">Kontaktformular</li><li data-en="Basic SEO setup">SEO-Grundeinrichtung</li></ul>
+      </article>
+      <article class="rec">
+        <h3>Pro</h3><p class="what" data-en="Multi-page website, our recommendation">Mehrseitige Website, unsere Empfehlung</p>
+        <p class="price"><small data-en="from">ab</small> € 1.745</p><p class="was"><span data-en="regular price from">regulär ab</span> <del>€ 3.490</del></p>
+        <ul><li data-en="Everything in Basic">Alles aus Basic</li><li data-en="Up to 8 pages">Bis zu 8 Unterseiten</li><li data-en="Copywriting support">Unterstützung bei Texten</li><li data-en="Advanced SEO and performance">Erweiterte SEO und Performance</li><li data-en="1 month of support after launch">1 Monat Betreuung nach dem Launch</li></ul>
+      </article>
+      <article>
+        <h3>Premium</h3><p class="what" data-en="Website and branding">Website und Branding</p>
+        <p class="price"><small data-en="from">ab</small> € 3.450</p><p class="was"><span data-en="regular price from">regulär ab</span> <del>€ 6.900</del></p>
+        <ul><li data-en="Everything in Pro">Alles aus Pro</li><li data-en="Logo and visual identity">Logo und visuelle Identität</li><li data-en="Online shop or booking system">Onlineshop oder Buchungssystem</li><li data-en="3 months of support after launch">3 Monate Betreuung nach dem Launch</li></ul>
+      </article>
+    </div>
+    <a class="btn" href="/#kontakt" data-en="Request a reference slot">Referenz-Platz anfragen</a>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap split">
+    <div class="split-h"><h2 data-en="Frequently asked questions">Häufige Fragen</h2></div>
+    {{>faq}}
+  </div>
+</section>
+
+<section class="sec contact" id="kontakt">
+  <div class="wrap contact-in">
+    <div class="contact-h">
+      <h2 data-en="Let’s bring your project to light.">Bringen wir Ihr Projekt ans Licht.</h2>
+      <p data-en="Five short questions, most of them answered with one click. We usually reply within 24 hours.">Fünf kurze Fragen, die meisten mit einem Klick beantwortet. Wir melden uns in der Regel innerhalb von 24 Stunden.</p>
+      <p class="direct"><span data-en="Prefer to talk directly?">Lieber direkt?</span> <a href="tel:+4368120491565">+43 681 20491565</a> <a href="mailto:info@luminary-studio.at">info@luminary-studio.at</a></p>
+    </div>
+    {{>funnel}}
+  </div>
+</section>

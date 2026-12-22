@@ -1,27 +1,95 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" data-light="day">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Seite nicht gefunden — Luminary Studio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seite nicht gefunden | Luminary Studio</title>
+  <meta name="description" content="">
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#060D18">
+  <meta name="theme-color" content="#e3eaf0">
   <link rel="icon" type="image/svg+xml" href="/assets/logo/favicon.svg">
-  <link rel="stylesheet" href="/css/style.css">
-</head>
-<body>
-
-  <main class="error-page">
-    <p class="big">404</p>
-    <h1>Diese Seite liegt im Dunkeln.</h1>
-    <p>Die gesuchte Seite existiert nicht oder wurde verschoben.</p>
-    <a href="/" class="btn btn-gold">Zurück ins Licht</a>
-  </main>
-
-  <!-- Vercel Web Analytics (cookiefrei, siehe Datenschutz) -->
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Luminary Studio">
+  <meta property="og:locale" content="de_AT">
+  <meta property="og:title" content="Seite nicht gefunden | Luminary Studio">
+  <meta property="og:description" content="">
+  <meta property="og:url" content="https://www.luminary-studio.at/404.html">
+  <meta property="og:image" content="https://www.luminary-studio.at/assets/logo/og-tageslicht.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/assets/fonts/Commissioner-Flare.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/Commissioner-Text.woff2" as="font" type="font/woff2" crossorigin>
   <script>
-    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  /* Sonnenhöhe über Wien, damit die Seite sofort im richtigen Licht erscheint */
+  (function(w,d){
+    var R=Math.PI/180;
+    w.sunAt=function(ms){
+      var n=ms/864e5-10957.5,L=280.46+.9856474*n,g=(357.528+.9856003*n)*R,
+      l=(L+1.915*Math.sin(g)+.02*Math.sin(2*g))*R,e=23.439*R,
+      dec=Math.asin(Math.sin(e)*Math.sin(l)),ra=Math.atan2(Math.cos(e)*Math.sin(l),Math.cos(l)),
+      h=(280.46062+360.98564737*n+16.3725)*R-ra,p=48.2085*R;
+      return{alt:Math.asin(Math.sin(p)*Math.sin(dec)+Math.cos(p)*Math.cos(dec)*Math.cos(h))/R,
+      ha:Math.atan2(Math.sin(h),Math.cos(h))/R};
+    };
+    w.setLight=function(m){
+      d.documentElement.setAttribute("data-light",m);
+      var t=d.querySelector('meta[name="theme-color"]');if(t)t.content=m==="day"?"#e3eaf0":"#0a1628";
+    };
+    var t=Date.now();try{var s=sessionStorage.getItem("licht");if(s)t=+s}catch(e){}
+    w.lightTime=t;w.setLight(sunAt(t).alt>-1?"day":"night");d.documentElement.classList.add("js");
+  })(window,document);
   </script>
-  <script defer src="/_vercel/insights/script.js"></script>
+  <link rel="stylesheet" href="/css/style.css?v=eb9ab912">
+</head>
+<body class="page">
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="head" id="kopf">
+  <div class="wrap head-in">
+    <a href="/" class="logo" aria-label="Luminary Studio, Startseite"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 14.6 9.4 23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6Z"></path></svg>
+<span>Luminary Studio</span></a>
+    <nav class="nav" id="nav" aria-label="Hauptnavigation">
+      <a href="/#projekte">Projekte</a>
+      <a href="/#leistungen">Leistungen</a>
+      <a href="/#prozess">Ablauf</a>
+      <a href="/#preise">Preise</a>
+      <a href="/#ueber-uns">Über uns</a>
+      <a href="/#faq">Fragen</a>
+    </nav>
+    <div class="head-act">
+      <a class="lang" href="/en/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <a class="btn btn-s" href="/#kontakt">Projekt starten</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menü"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+<main id="inhalt" tabindex="-1">
+<div class="wrap lost"><h1>Diese Seite liegt im Dunkeln.</h1><p>Die Adresse existiert nicht oder wurde verschoben.</p><a class="btn btn-l" href="/">Zur Startseite</a></div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <a href="/" class="logo" aria-label="Luminary Studio, Startseite"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 14.6 9.4 23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6Z"></path></svg>
+<span>Luminary Studio</span></a>
+      <p>Where vision meets light.</p>
+    </div>
+    <address>
+      <a href="mailto:info@luminary-studio.at">info@luminary-studio.at</a>
+      <a href="tel:+4368120491565">+43 681 20491565</a>
+      <span>Handelskai 214, 1020 Wien</span>
+    </address>
+    <ul>
+      <li><a href="/projekte.html">Alle Projekte</a></li>
+      <li><a href="https://www.instagram.com/luminary.studio1/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="/impressum.html">Impressum</a></li>
+      <li><a href="/datenschutz.html">Datenschutz</a></li>
+    </ul>
+    <p class="foot-c">© 2026 Luminary Studio</p>
+  </div>
+</footer>
+<script defer src="/js/main.js?v=95b4ff99"></script>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

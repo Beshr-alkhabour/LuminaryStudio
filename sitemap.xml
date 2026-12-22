@@ -1,23 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.luminary-studio.at/</loc>
-    <lastmod>2026-09-24</lastmod>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.luminary-studio.at/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luminary-studio.at/en/"/>
+  </url>
+  <url>
+    <loc>https://www.luminary-studio.at/en/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.luminary-studio.at/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luminary-studio.at/en/"/>
   </url>
   <url>
     <loc>https://www.luminary-studio.at/projekte.html</loc>
-    <lastmod>2026-09-24</lastmod>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.luminary-studio.at/projekte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luminary-studio.at/en/projekte.html"/>
+  </url>
+  <url>
+    <loc>https://www.luminary-studio.at/en/projekte.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.luminary-studio.at/projekte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luminary-studio.at/en/projekte.html"/>
   </url>
   <url>
     <loc>https://www.luminary-studio.at/projekte/fluxa.html</loc>
-    <lastmod>2026-09-24</lastmod>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.luminary-studio.at/projekte/fluxa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luminary-studio.at/en/projekte/fluxa.html"/>
+  </url>
+  <url>
+    <loc>https://www.luminary-studio.at/en/projekte/fluxa.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.luminary-studio.at/projekte/fluxa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luminary-studio.at/en/projekte/fluxa.html"/>
   </url>
   <url>
     <loc>https://www.luminary-studio.at/projekte/msh-photovoltaik.html</loc>
-    <lastmod>2026-09-29</lastmod>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.luminary-studio.at/projekte/msh-photovoltaik.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luminary-studio.at/en/projekte/msh-photovoltaik.html"/>
   </url>
   <url>
-    <loc>https://www.luminary-studio.at/projekte/kleintierkardiologie.html</loc>
-    <lastmod>2026-09-29</lastmod>
+    <loc>https://www.luminary-studio.at/en/projekte/msh-photovoltaik.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.luminary-studio.at/projekte/msh-photovoltaik.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luminary-studio.at/en/projekte/msh-photovoltaik.html"/>
   </url>
 </urlset>
