@@ -4,7 +4,7 @@
 @font-face{font-family:"Commissioner";src:url("/assets/fonts/Commissioner-Text.woff2") format("woff2");font-weight:400 700;font-display:swap}
 
 :root{
-  --room:#59546a;--bg:#0a1628;--wall:#14243d;--up:#12223a;--ink:#f3f6f9;--soft:#aebccb;--line:#2a3d58;--field:#7f93aa;
+  --bg:#0a1628;--wall:#14243d;--up:#12223a;--ink:#f3f6f9;--soft:#aebccb;--line:#2a3d58;--field:#7f93aa;
   --gold:#e0a93f;--mark:#edba57;--err:#ff9d8f;
   --head:"Commissioner Flare","Optima","Candara",sans-serif;--text:"Commissioner",system-ui,sans-serif;
   --pad:clamp(1.15rem,4.2vw,4rem);--sec:clamp(5rem,11vw,10rem);--r:6px;
@@ -52,11 +52,8 @@ main:focus,[tabindex="-1"]:focus{outline:none}
 .burger i{position:absolute;left:.6rem;right:.6rem;height:2px;background:currentColor;top:1.05rem;transition:transform .3s var(--out)}.burger i+i{top:1.6rem}
 .burger[aria-expanded=true] i{transform:translateY(.275rem) rotate(45deg)}.burger[aria-expanded=true] i+i{transform:translateY(-.275rem) rotate(-45deg)}
 
-/* Hero: Websites an der Wand, Licht durchs Fenster */
-.hero{position:relative;isolation:isolate;overflow:hidden;background:var(--room);min-height:min(100svh,62rem);display:flex}
-.hero:not(.lit) .hero-light{display:none}
-.hero:not(.lit){background:linear-gradient(115deg,var(--wall) 40%,var(--room))}
-.hero-light{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;mix-blend-mode:multiply}
+/* Hero: drei Websites neben der Überschrift */
+.hero{position:relative;isolation:isolate;overflow:hidden;background:var(--bg);min-height:min(100svh,62rem);display:flex}
 .hero-wall{position:absolute;inset:0;z-index:0}
 .hang{position:absolute;box-shadow:18px 26px 38px -8px rgb(6 18 38/.42),4px 4px 7px rgb(6 18 38/.3);overflow:hidden;border-radius:4px}
 .hang img{width:100%}
@@ -291,4 +288,4 @@ h1{font-size:clamp(2.55rem,5.1vw,4.9rem);line-height:1.01;letter-spacing:-.025em
 }
 @media(max-width:430px){.head-in{gap:.6rem}.head-act{gap:.2rem}.head .btn-s{display:none}.hero-cta .btn{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
-@media print{.head,.hero-wall,.hero-light,.check,.funnel{display:none}}
+@media print{.head,.hero-wall,.check,.funnel{display:none}}

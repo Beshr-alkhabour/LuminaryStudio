@@ -14,7 +14,7 @@ const SITE = "https://www.luminary-studio.at";
 const read = (p) => readFileSync(p, "utf8").replace(/\r\n/g, "\n");
 const partial = (n) => read(join(SRC, "partials", n + ".html"));
 const hash = (p) => createHash("sha1").update(read(join(ROOT, p))).digest("hex").slice(0, 8);
-const V = { css: hash("css/style.css"), js: hash("js/main.js"), light: hash("js/light.js") };
+const V = { css: hash("css/style.css"), js: hash("js/main.js") };
 
 const walk = (d) => readdirSync(d).flatMap((f) => {
   const p = join(d, f);
@@ -75,7 +75,7 @@ for (const file of walk(join(SRC, "pages"))) {
       ogtitle: esc(t.ogtitle || t.title), ogdesc: esc(t.ogdesc || t.description || ""),
       ogtype: meta.ogtype || "website", oglocale: lang === "en" ? "en_GB" : "de_AT",
       ld, other, otherlang: lang === "de" ? "en" : "de",
-      bodyclass: meta.bodyclass || "page", light: meta.hero ? `<script defer src="/js/light.js?v=${V.light}"></script>` : "",
+      bodyclass: meta.bodyclass || "page",
       css: V.css, js: V.js, year: "2026",
     };
     let html = include(partial("layout").replace("{{content}}", () => raw.slice(m[0].length)));
