@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de" data-light="day">
+<html lang="de">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,7 +9,7 @@
   <link rel="alternate" hreflang="de" href="https://www.luminary-studio.at/projekte/kleintierkardiologie.html">
   <link rel="alternate" hreflang="en" href="https://www.luminary-studio.at/en/projekte/kleintierkardiologie.html">
   <link rel="alternate" hreflang="x-default" href="https://www.luminary-studio.at/projekte/kleintierkardiologie.html">
-  <meta name="theme-color" content="#e3eaf0">
+  <meta name="theme-color" content="#0a1628">
   <link rel="icon" type="image/svg+xml" href="/assets/logo/favicon.svg">
   <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png">
   <meta property="og:type" content="article">
@@ -18,33 +18,14 @@
   <meta property="og:title" content="Kleintierkardiologie: Redesign-Konzept ohne Auftrag | Luminary Studio">
   <meta property="og:description" content="Redesign-Konzept auf eigene Initiative: wie eine kardiologische Tierarztpraxis Tierbesitzer und überweisende Tierärzte auf einer Website erreichen könnte.">
   <meta property="og:url" content="https://www.luminary-studio.at/projekte/kleintierkardiologie.html">
-  <meta property="og:image" content="https://www.luminary-studio.at/assets/logo/og-tageslicht.png">
+  <meta property="og:image" content="https://www.luminary-studio.at/assets/logo/og-studio.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="/assets/fonts/Commissioner-Flare.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/Commissioner-Text.woff2" as="font" type="font/woff2" crossorigin>
-  <script>
-  /* Sonnenhöhe über Wien, damit die Seite sofort im richtigen Licht erscheint */
-  (function(w,d){
-    var R=Math.PI/180;
-    w.sunAt=function(ms){
-      var n=ms/864e5-10957.5,L=280.46+.9856474*n,g=(357.528+.9856003*n)*R,
-      l=(L+1.915*Math.sin(g)+.02*Math.sin(2*g))*R,e=23.439*R,
-      dec=Math.asin(Math.sin(e)*Math.sin(l)),ra=Math.atan2(Math.cos(e)*Math.sin(l),Math.cos(l)),
-      h=(280.46062+360.98564737*n+16.3725)*R-ra,p=48.2085*R;
-      return{alt:Math.asin(Math.sin(p)*Math.sin(dec)+Math.cos(p)*Math.cos(dec)*Math.cos(h))/R,
-      ha:Math.atan2(Math.sin(h),Math.cos(h))/R};
-    };
-    w.setLight=function(m){
-      d.documentElement.setAttribute("data-light",m);
-      var t=d.querySelector('meta[name="theme-color"]');if(t)t.content=m==="day"?"#e3eaf0":"#0a1628";
-    };
-    var t=Date.now();try{var s=sessionStorage.getItem("licht");if(s)t=+s}catch(e){}
-    w.lightTime=t;w.setLight(sunAt(t).alt>-1?"day":"night");d.documentElement.classList.add("js");
-  })(window,document);
-  </script>
-  <link rel="stylesheet" href="/css/style.css?v=eb9ab912">
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="stylesheet" href="/css/style.css?v=33fc0689">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
